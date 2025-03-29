@@ -1,7 +1,6 @@
 # Inception
 
-## Backlog
-El backlog se puede consultar en la siguiente página [Backlog](Backlog)
+- El backlog se puede consultar en la siguiente página: [Backlog](Backlog)
 
 # Sprint 1
 
