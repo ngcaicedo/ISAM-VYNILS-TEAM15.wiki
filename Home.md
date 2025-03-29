@@ -1,4 +1,4 @@
-# Inseption
+# Inception
 
 # Sprint 1
 
