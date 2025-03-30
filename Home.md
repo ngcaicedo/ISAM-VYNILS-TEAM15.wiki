@@ -6,6 +6,7 @@
 # Inception
 
 - El backlog se puede consultar en la siguiente página: [Backlog](Backlog)
+- Diseño de UX/UI: [Wireframe Navegable](https://www.figma.com/proto/GRlbx2IR62P6TNw1kSw7ad/Inception?page-id=22%3A3892&node-id=26-4176&p=f&viewport=608%2C-907%2C0.47&t=GOIBnur3LWtpsIKz-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=26%3A4176)
 
 # Sprint 1
 
