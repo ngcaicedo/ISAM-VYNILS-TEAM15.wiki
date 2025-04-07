@@ -8,6 +8,7 @@
 - El backlog se puede consultar en la siguiente página: [Backlog](Backlog)
 - Diseño de UX/UI: [Wireframe Navegable](https://www.figma.com/proto/GRlbx2IR62P6TNw1kSw7ad/Inception?page-id=22%3A3892&node-id=26-4176&p=f&viewport=608%2C-907%2C0.47&t=GOIBnur3LWtpsIKz-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=26%3A4176)
 - Evidencia reunión semana 1: [Acta reunion semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EQgV3ww6aBtKls8iwTU7ngcBaQWmp0OAKtKquLSq6-nxUQ?e=GStabc)
+- Evidencia reunión semana 2: [Acta reunion semana 2](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/ESKENltPEvdNvirkeKJnQswBQp0Twwg7kh7oRImK6C7bYw?e=obaqfX)
 
 # Sprint 1
 
