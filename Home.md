@@ -12,6 +12,8 @@
 
 # Sprint 1
 
+- Evidencia reunión semana 3: [Acta reunion semana 3](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EQFcHQaQl89HqELPoSnHfSEBqtihFOH6i3_IprAfahGX6g?e=H6cS2O)
+
 # Sprint 2
 
 # Sprint 3
