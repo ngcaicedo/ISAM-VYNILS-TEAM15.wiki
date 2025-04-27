@@ -17,18 +17,6 @@
 - Documento retrospectiva: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EdIsLmeJ8U9HojVvU4j-qlcBE4Dbgcmc1GjZYqiREkTvgw?e=y9jyb5)
 - Estrategia de pruebas: [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/Ees0ALWFtiFKnV8Z2A8PepwBw2QGWz8O-VWk7Aqzh7GNlg?e=EEg8qX)
 
-## Diseño de arquitectura - Primera versión
-### Diagrama de Paquetes
-![Diagramas-DiagramaPaquetes drawio](https://github.com/user-attachments/assets/fcdfe39e-c747-43c0-8d25-d8d147a4dea6)
-
-
-### Diagrama de Clases
-![Diagramas-DiagramaClases drawio](https://github.com/user-attachments/assets/e197bd6b-1606-41a6-a55f-d3eb75ed4106)
-
-### Diagrama de Componentes
-![Diagramas-DiagramaComponentes drawio](https://github.com/user-attachments/assets/b0285e3a-96c1-4254-a755-9f8ee5314421)
-
-
 # Sprint 2
 
 # Sprint 3
