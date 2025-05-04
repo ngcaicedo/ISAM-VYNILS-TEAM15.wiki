@@ -12,10 +12,10 @@
 
 # Sprint 1
 
-* Documentación arquitectura: [Documentacion Arquitectura](Documentacion-de-Arquitectura)
-* Evidencia reunión semana 3: [Acta reunion semana 3](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EQFcHQaQl89HqELPoSnHfSEBqtihFOH6i3_IprAfahGX6g?e=H6cS2O)
-* Evidencia reunión semana 4: [Acta reunion semana 3](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EegSFx5IAlxDjODlBInRXtMBX3OapzOnFx1AdQlGR81IjQ?e=pQ3bsm)
-* Documento retrospectiva: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EdIsLmeJ8U9HojVvU4j-qlcBE4Dbgcmc1GjZYqiREkTvgw?e=y9jyb5)
+* Documentación arquitectura: [Documentación Arquitectura](Documentacion-de-Arquitectura)
+* Evidencia reunión semana 3: [Acta reunión semana 3](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EQFcHQaQl89HqELPoSnHfSEBqtihFOH6i3_IprAfahGX6g?e=H6cS2O)
+* Evidencia reunión semana 4: [Acta reunión semana 3](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EegSFx5IAlxDjODlBInRXtMBX3OapzOnFx1AdQlGR81IjQ?e=pQ3bsm)
+* Documento retrospectiva Inception: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EdIsLmeJ8U9HojVvU4j-qlcBE4Dbgcmc1GjZYqiREkTvgw?e=y9jyb5)
 * Estrategia de pruebas: [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EYNH27VeChRJoS8AvRrWTgQBT42dJwiVUUD9nYZ7kPObtQ?e=gBqxVx)
 * Resultados de pruebas: [Resultados de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EbwRNE2jcqtEt46BUW8D2esBIcT-vojGFKL67ca2SpSQ5Q?e=7X0NTo)
 	1. Video prueba manual HU01 Guest: [Test HU01 Guest](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EQV13MsM6fhHljFRKqu01HgBRuQZannJng2nHZn8yMs3Bg?e=BZnMGi)
@@ -25,5 +25,9 @@
 	5. Video prueba E2E HU07: [Test E2E HU07](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/Eae5GuXlLfVDnAxz3PkVfQ4BRhyhOZ1Mu2bYBeqCf3kOnw?e=NIAv1r)
 
 # Sprint 2
+* Documentación arquitectura: [Documentación Arquitectura](Documentacion-de-Arquitectura)
+* Evidencia reunión semana 3: 
+* Evidencia reunión semana 4: 
+* Documento retrospectiva Sprint 1: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EdIsLmeJ8U9HojVvU4j-qlcBE4Dbgcmc1GjZYqiREkTvgw?e=y9jyb5)
 
 # Sprint 3
