@@ -29,5 +29,16 @@
 * Evidencia reunión semana 5: [Acta reunión semana 5](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EWb7SvDYITVMuhCiLAhbIZcB8iJC3USfcK0HV9KUj0ox1Q?e=mhoCNz)
 * Evidencia reunión semana 6: 
 * Documento retrospectiva Sprint 1: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/ETb5UuiDlepFr6ROLOV8ob0BfpnkV0SzOINISGjPFVf9Uw?e=nHMRso)
+* Estrategia de pruebas: [Estrategia de pruebas]()
+* Resultados de pruebas: [Resultados de pruebas]()
+	1. Video prueba manual HU02 Guest: [Test HU02 Guest](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EYB0aYx8w-ZJraKuqQJB8uABP7WKosDG1SsNdrWqPdB4KA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Q5dywQ)
+	2. Video prueba manual HU02 Collector: [Test HU02 Collector](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/ESFCcAt0iO5Es89xynE_Rn4B1ejamcoTpMZd06mniUfz6g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aOSDUC)
+	3. Video prueba manual HU03 Guest: [Test HU03 Guest](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EWoJNAiY1g9Dqm-lvsUXZjgBeiYZl145dKaoh9LyOZZpIQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=N5s9YS)
+	4. Video prueba manual HU03 Collector: [Test HU03 Collector](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EcrrJFxlwn1OizZSRM1gYqwB0Y1aIehcRAADHx2QkU_lnA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Lf3vRO)
+	5. Video prueba manual HU04 Guest: [Test HU04 Guest](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EWsz-tRQQWtDkc5gpmIGMK0BoXRXXWLY_axST3LHxjc5IA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2cKaHd)
+	6. Video prueba manual HU04 Collector: [Test HU04 Collector](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EaP-re5aWlxOvZYXTCamn3oBKYnCW4sQ_7JTmrok0HsdlA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=c9Icjf)
+	7. Video prueba E2E HU02: [Test E2E HU02]()
+	8. Video prueba E2E HU03: [Test E2E HU03]()
+	9. Video prueba E2E HU04: [Test E2E HU04]()
 
 # Sprint 3
