@@ -27,7 +27,7 @@
 # Sprint 2
 * Documentación arquitectura: [Documentación Arquitectura](Documentacion-de-Arquitectura)
 * Evidencia reunión semana 5: [Acta reunión semana 5](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EWb7SvDYITVMuhCiLAhbIZcB8iJC3USfcK0HV9KUj0ox1Q?e=mhoCNz)
-* Evidencia reunión semana 6: 
+* Evidencia reunión semana 6: [Acta reunión semana 6](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EQMi_TlvWp5LkhzF1mQsA1YBr629U6PHex77bq8DoN_amQ?e=xGksqm)
 * Documento retrospectiva Sprint 1: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/ETb5UuiDlepFr6ROLOV8ob0BfpnkV0SzOINISGjPFVf9Uw?e=nHMRso)
 * Estrategia de pruebas: [Estrategia de pruebas]()***←
 * Reporte de micro-optimizaciones: [Reporte de micro-optimizaciones]()***←
