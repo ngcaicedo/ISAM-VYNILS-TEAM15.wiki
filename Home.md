@@ -29,10 +29,10 @@
 * Evidencia reunión semana 5: [Acta reunión semana 5](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EWb7SvDYITVMuhCiLAhbIZcB8iJC3USfcK0HV9KUj0ox1Q?e=mhoCNz)
 * Evidencia reunión semana 6: [Acta reunión semana 6](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EQMi_TlvWp5LkhzF1mQsA1YBr629U6PHex77bq8DoN_amQ?e=xGksqm)
 * Documento retrospectiva Sprint 1: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/ETb5UuiDlepFr6ROLOV8ob0BfpnkV0SzOINISGjPFVf9Uw?e=nHMRso)
-* Estrategia de pruebas: [Estrategia de pruebas]()***←
-* Reporte de micro-optimizaciones: [Reporte de micro-optimizaciones]()***←
-* Reporte de perfilamiento: [Reporte de perfilamiento]()***←
-* Resultados de pruebas: [Resultados de pruebas]()***←
+* Estrategia de pruebas: [Estrategia de pruebas]()
+* Reporte de micro-optimizaciones: [Reporte de micro-optimizaciones]()
+* Reporte de perfilamiento: [Reporte de perfilamiento]()
+* Resultados de pruebas: [Resultados de pruebas]()
 	1. Video prueba manual HU02 Guest: [Test HU02 Guest](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EYB0aYx8w-ZJraKuqQJB8uABP7WKosDG1SsNdrWqPdB4KA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Q5dywQ)
 	2. Video prueba manual HU02 Collector: [Test HU02 Collector](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/ESFCcAt0iO5Es89xynE_Rn4B1ejamcoTpMZd06mniUfz6g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aOSDUC)
 	3. Video prueba manual HU03 Guest: [Test HU03 Guest](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EWoJNAiY1g9Dqm-lvsUXZjgBeiYZl145dKaoh9LyOZZpIQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=N5s9YS)
