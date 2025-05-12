@@ -32,6 +32,7 @@
 * Estrategia de pruebas: [Estrategia de pruebas]()
 * Reporte de micro-optimizaciones: [Reporte de micro-optimizaciones](https://github.com/ngcaicedo/ISAM-VYNILS-TEAM15/wiki/Reporte-de-optimizaciones-y-micro%E2%80%90optimizaciones)
 * Reporte de perfilamiento: [Reporte de perfilamiento]()
+* Soporte perfilamiento: [Carpeta trace perfilamiento](https://uniandes-my.sharepoint.com/:f:/g/personal/j_casallasp_uniandes_edu_co/EoqoGa1ZahpKgf6pozF6SpIBkxseR3H5W3bz_ujVK2H77g?e=5hdXtg)
 * Resultados de pruebas: [Resultados de pruebas]()
 	1. Video prueba manual HU02 Guest: [Test HU02 Guest](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EYB0aYx8w-ZJraKuqQJB8uABP7WKosDG1SsNdrWqPdB4KA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Q5dywQ)
 	2. Video prueba manual HU02 Collector: [Test HU02 Collector](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/ESFCcAt0iO5Es89xynE_Rn4B1ejamcoTpMZd06mniUfz6g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aOSDUC)
