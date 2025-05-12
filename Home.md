@@ -29,7 +29,7 @@
 * Evidencia reunión semana 5: [Acta reunión semana 5](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EWb7SvDYITVMuhCiLAhbIZcB8iJC3USfcK0HV9KUj0ox1Q?e=mhoCNz)
 * Evidencia reunión semana 6: [Acta reunión semana 6](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EQMi_TlvWp5LkhzF1mQsA1YBr629U6PHex77bq8DoN_amQ?e=xGksqm)
 * Documento retrospectiva Sprint 1: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/ETb5UuiDlepFr6ROLOV8ob0BfpnkV0SzOINISGjPFVf9Uw?e=nHMRso)
-* Estrategia de pruebas: [Estrategia de pruebas]()
+* Estrategia de pruebas: [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_santamariab1_uniandes_edu_co/EVuq1gMfuYlGmFR7UpjKclUB-fIbOOQ4qnoahoC-VyA5DA?e=OaCJpN)
 * Reporte de micro-optimizaciones: [Reporte de micro-optimizaciones](https://github.com/ngcaicedo/ISAM-VYNILS-TEAM15/wiki/Reporte-de-optimizaciones-y-micro%E2%80%90optimizaciones)
 * Reporte de perfilamiento: [Reporte de perfilamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EY9iCB0QUTdBs9_CenEHU90BTRpY37cDB5bNvZJXmDyYxQ?e=xS88Y5)
 * Soporte perfilamiento: [Carpeta trace perfilamiento](https://uniandes-my.sharepoint.com/:f:/g/personal/j_casallasp_uniandes_edu_co/EoqoGa1ZahpKgf6pozF6SpIBkxseR3H5W3bz_ujVK2H77g?e=5hdXtg)
