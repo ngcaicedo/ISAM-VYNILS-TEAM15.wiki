@@ -45,3 +45,4 @@
 	9. Video prueba E2E HU04: [Test E2E HU04](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EcDDKXaLoQ9Kh4ql5sHKcW8BGPaoo_8TdTTEHpFwKRY85g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=uy6j7Z)
 
 # Sprint 3
+* Documento retrospectiva Sprint 2: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EcYoL6NJWHdHiVEDiw7jry8BdpdcSnNsicnWN_C7TuoF6w?e=X4JnSl)
