@@ -46,3 +46,4 @@
 
 # Sprint 3
 * Documento retrospectiva Sprint 2: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EcYoL6NJWHdHiVEDiw7jry8BdpdcSnNsicnWN_C7TuoF6w?e=QYbMaO)
+* Evidencia reunión semana 7: [Acta reunión semana 7](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EZY-CNdmz1ZAhW-Q1dIUFSQBO0yeyp2dOCDyRk87X0j1Ew?e=3UTt5W)
