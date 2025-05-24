@@ -48,3 +48,4 @@
 * Documento retrospectiva Sprint 2: [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EcYoL6NJWHdHiVEDiw7jry8BdpdcSnNsicnWN_C7TuoF6w?e=QYbMaO)
 * Evidencia reunión semana 7: [Acta reunión semana 7](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EZY-CNdmz1ZAhW-Q1dIUFSQBO0yeyp2dOCDyRk87X0j1Ew?e=3UTt5W)
 * Evidencia reunión semana 8: [Acta reunión semana 7](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EVMkiVRf8GVIgTUpgBhDrEYBPsFenbrmL_9mEhNSuF5mlA?e=TEO2Ry)
+* Resultado de pruebas E2E con Espresso (HU01-HU08): [Video pruebas E2E HU1-HU8](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EYuwRCk4rlNFhqNnE95hoNEBAMuPG6utk3HI-3WadUwvLw?e=h4EGDu)
