@@ -51,3 +51,4 @@
 * Resultado de pruebas E2E con Espresso (HU01-HU08): [Video pruebas E2E HU1-HU8](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/EYuwRCk4rlNFhqNnE95hoNEBAMuPG6utk3HI-3WadUwvLw?e=h4EGDu)
 * Resultado de pruebas manuales (HU01-HU08): [Video pruebas manuales HU1-HU8](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/ESeWciTOxDpPiB1yxK89oMkBEF_aTNLLJMxn6PgWvd1O6g?e=xOBW3s)
 * Reporte perfilamiento: [Reporte perfilamiento HU1-HU8](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/ESYRB1EQhhtBmp-RuH2TrEIB4P1hFZIGhYgFXO0IENNg4w?e=3Xmd4e)
+* Soporte perfilamiento: [Carpeta trace perfilamiento](https://uniandes-my.sharepoint.com/:f:/g/personal/j_casallasp_uniandes_edu_co/EoqoGa1ZahpKgf6pozF6SpIBkxseR3H5W3bz_ujVK2H77g?e=5hdXtg)
