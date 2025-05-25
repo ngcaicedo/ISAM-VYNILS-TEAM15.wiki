@@ -53,3 +53,4 @@
 * Reporte perfilamiento: [Reporte perfilamiento HU1-HU8](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/ESYRB1EQhhtBmp-RuH2TrEIB4P1hFZIGhYgFXO0IENNg4w?e=3Xmd4e)
 * Soporte perfilamiento: [Carpeta trace perfilamiento](https://uniandes-my.sharepoint.com/:f:/g/personal/j_casallasp_uniandes_edu_co/EoqoGa1ZahpKgf6pozF6SpIBkxseR3H5W3bz_ujVK2H77g?e=5hdXtg)
 * Estrategia de pruebas: [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_casallasp_uniandes_edu_co/EUbmk11vDI9Ln7nWIcuYOCsBt83XAev1rUvrqRb4hxMStQ?e=Va2tRf)
+* Accesibilidad multi-idioma implementada: [Demo multi-idioma (Es-En-De-Fr)](https://uniandes-my.sharepoint.com/:v:/g/personal/j_casallasp_uniandes_edu_co/ESHCgXnEzrtJvPHS_6j0rBIBPxWiPb2rt2JBqfgNcgos-Q?e=QltAam)
